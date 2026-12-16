@@ -9,6 +9,8 @@
 
 ## 먼저 볼 자료
 
+- **[제출 요약: 설계 결정과 확인 사례](docs/SUBMISSION.md)** — 평가자가 먼저 읽을 핵심 설명
+
 - [설계 설명](docs/DESIGN.md): 개선 목적, 객체 간 협력, 개념 적용, 설계 선택과 한계
 - [평가 기준 대응표와 개선 전후 비교](docs/REQUIREMENTS.md)
 - [검증 결과 및 재현 절차](docs/TEST-RESULTS.md)
@@ -65,9 +67,9 @@ npm run preview -- --host 127.0.0.1
 
 기준은 2026-12-16 작업 시작 시 이 대화에서 업데이트한 `work/profile` 소스입니다. 과거 GitHub Pages의 빌드 파일을 기준으로 삼지 않았습니다. 원본 전체를 `baseline/`에 보존했으며 의존성, 빌드 결과, 배포 계정 설정은 제외했습니다. 파일이 보관 시점 이후 바뀌지 않았는지는 `node tests/verify-baseline.mjs`로 확인합니다. 원본과 현재 `src/pages/HomePage.tsx`, `src/data/projects.ts`를 비교하면 실제 연결 지점과 유지된 콘텐츠를 확인할 수 있습니다.
 
-## 별도 공개 저장소로 제출하기
+## 다른 저장소로 재게시하기 (참고)
 
-이 폴더가 저장소의 **최상위 폴더**가 되도록 업로드합니다. 기존 `portfolio-pages`를 덮어쓰지 않습니다.
+현재 제출용 Public 저장소와 Pages 배포는 완료되어 있습니다. 아래는 다른 저장소에 다시 게시할 경우의 절차입니다. 이 폴더가 저장소의 **최상위 폴더**가 되도록 업로드합니다. 기존 `portfolio-pages`를 덮어쓰지 않습니다.
 
 1. GitHub에서 새로운 **Public** 저장소를 만듭니다. 예: `portfolio-oop-assignment`. 빈 저장소로 생성합니다.
 2. 이 폴더에서 실행합니다. 아래 URL의 저장소 이름은 실제 만든 이름으로 바꾸세요.

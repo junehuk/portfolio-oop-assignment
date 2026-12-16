@@ -61,3 +61,7 @@
 - 배포 실행: https://github.com/junehuk/portfolio-oop-assignment/actions/runs/49817502464
 - GitHub Actions에서 npm ci·단위 테스트·린트·빌드·Pages 배포 성공.
 - 공개 사이트 직접 조작: focus 검색 1개 → React 태그 조합 0개/빈 결과 안내 → 초기화 3개 복구. 대표 이미지 3개 naturalWidth>0 확인.
+
+## 제출 직전 재검증
+
+GitHub main(9194ed5)을 별도 빈 폴더에 shallow clone하여 로컬 작업 폴더에만 존재하는 파일에 의존하지 않는지 확인했다. 보관 원본 56개 SHA-256 일치, npm ci 성공, 단위 테스트 13/13 통과, ESLint 및 TypeScript/Vite 빌드 통과. 공개 페이지에서도 FOCUS 검색 후 React 선택 시 0개 안내, 초기화 시 원래 3개 복구를 재확인했다. 문서의 오래된 배포 전 설명을 수정하고 제출 핵심 요약을 추가했다.
