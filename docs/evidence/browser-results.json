@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "url": "http://127.0.0.1:5187/portfolio-oop-assignment/dist/",
+  "browser": "158.0.8127.108",
+  "results": [
+    {
+      "id": "B01",
+      "request": "초기 화면",
+      "expected": "여기도, 칸칸, Focus AI 순서로 3개",
+      "actual": "PASS"
+    },
+    {
+      "id": "B02",
+      "request": "검색어 FOCUS",
+      "expected": "Focus AI 1개",
+      "actual": "PASS"
+    },
+    {
+      "id": "B03",
+      "request": "FOCUS 검색과 React 태그",
+      "expected": "검색 결과 없음",
+      "actual": "PASS"
+    },
+    {
+      "id": "B04",
+      "request": "조건 초기화",
+      "expected": "검색어와 태그 해제, 원래 3개 복원",
+      "actual": "PASS"
+    },
+    {
+      "id": "B05",
+      "request": "JavaScript 태그를 두 번 클릭",
+      "expected": "첫 클릭 Focus AI만, 재클릭 전체",
+      "actual": "PASS"
+    },
+    {
+      "id": "B06",
+      "request": "필터 후 상세보기와 이미지 탭, Escape 닫기",
+      "expected": "상세 제목·이미지 표시, 닫은 후 필터 유지",
+      "actual": "PASS"
+    },
+    {
+      "id": "B07",
+      "request": "저장소 하위 경로 이미지 로딩",
+      "expected": "프로젝트 대표 이미지 3개 정상 로딩",
+      "actual": "PASS"
+    },
+    {
+      "id": "B08",
+      "request": "390px 모바일 화면 검색",
+      "expected": "가로 넘침 없이 검색 가능",
+      "actual": "PASS"
+    },
+    {
+      "id": "B09",
+      "request": "브라우저 런타임 오류",
+      "expected": "0건",
+      "actual": "PASS"
+    }
+  ],
+  "errors": []
+}
