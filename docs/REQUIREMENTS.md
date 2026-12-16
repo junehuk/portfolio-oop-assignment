@@ -12,7 +12,7 @@
 | 작업 전 보관 | 최신 로컬 소스를 baseline에 복사, SHA-256 기록 | verify-baseline.mjs |
 | 정상/경계/상태/확장 | 실제 값으로 검사하는 내장 Node 테스트 | T01–13, 브라우저 B01–09 |
 | 실행·게시 가능 | Vite 빌드, 상대 자산 경로, Pages workflow | build.txt, B07 |
-| 별도 Public 저장소 | 새 저장소 업로드 절차와 실행 방법 포함 | README: 원격 생성·배포는 사용자가 실행해야 함 |
+| 별도 Public 저장소 | 새 저장소 업로드 절차와 실행 방법 포함 | README의 별도 Public 저장소 및 Pages 공개 주소 확인 완료 |
 | 출처 및 AI 사용 | 기존 캡처·서비스 기여 링크 유지, Codex 활용 공개 | README 마지막 절 |
 
 ## 개선 전후

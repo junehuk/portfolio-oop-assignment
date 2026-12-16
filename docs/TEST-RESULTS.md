@@ -2,7 +2,7 @@
 
 ## 실행 환경과 범위
 
-2026-12-16, Windows, Node.js v24.14.0, 프로젝트 package-lock.json에 맞춰 `npm ci` 설치 후 검증했다. 브라우저는 Playwright로 Chrome을 실행했다. 정확한 Chrome 버전은 [browser-results.json](evidence/browser-results.json)에 있다. 단위 테스트는 외부 API나 mock 없이 실제 객체를 사용한다. 브라우저는 빌드 결과를 로컬 정적 서버의 `/portfolio-oop-assignment/dist/` 하위 경로에서 열었다. 실제 원격 GitHub Pages 배포 성공을 주장하지 않는다.
+2026-12-16, Windows, Node.js v24.14.0, 프로젝트 package-lock.json에 맞춰 `npm ci` 설치 후 검증했다. 브라우저는 Playwright로 Chrome을 실행했다. 정확한 Chrome 버전은 [browser-results.json](evidence/browser-results.json)에 있다. 단위 테스트는 외부 API나 mock 없이 실제 객체를 사용한다. 브라우저는 빌드 결과를 로컬 정적 서버의 `/portfolio-oop-assignment/dist/` 하위 경로에서 열었다. 이후 GitHub Actions 배포를 완료했으며 공개 사이트에서도 검색·태그 AND·초기화·대표 이미지 3개 로딩을 확인했다.
 
 ## 자동 테스트: 입력·기대·실제
 
@@ -52,4 +52,12 @@
 
 ## 검증의 한계
 
-직접 체험 iframe은 외부 서비스 상태와 로그인에 의존하므로 외부 서비스의 정상 작동은 검증 범위가 아니다. 실제 금융/여행 API를 호출한 테스트가 아니다. GitHub 계정의 새 저장소·Pages 설정 및 배포 후 URL 접근은 업로드 후 확인해야 한다. 정상 상세보기의 회귀는 Focus AI 이미지 탭과 모달 닫기를 대표 사례로 확인했으며 모든 프로젝트의 모든 탭을 전수 검사하지는 않았다. npm 설치에서 기존 의존성의 보안 감사 경고가 보고됐으며, 이번 과제에서는 의존성 보안 업데이트를 수행하지 않았다.
+직접 체험 iframe은 외부 서비스 상태와 로그인에 의존하므로 외부 서비스의 정상 작동은 검증 범위가 아니다. 실제 금융/여행 API를 호출한 테스트가 아니다. 별도 Public 저장소 생성 및 GitHub Pages 공개 URL 접근 확인을 완료했다. 정상 상세보기의 회귀는 Focus AI 이미지 탭과 모달 닫기를 대표 사례로 확인했으며 모든 프로젝트의 모든 탭을 전수 검사하지는 않았다. npm 설치에서 기존 의존성의 보안 감사 경고가 보고됐으며, 이번 과제에서는 의존성 보안 업데이트를 수행하지 않았다.
+
+## 공개 배포 확인
+
+- 저장소: https://github.com/junehuk/portfolio-oop-assignment
+- 사이트: https://junehuk.github.io/portfolio-oop-assignment/
+- 배포 실행: https://github.com/junehuk/portfolio-oop-assignment/actions/runs/49817502464
+- GitHub Actions에서 npm ci·단위 테스트·린트·빌드·Pages 배포 성공.
+- 공개 사이트 직접 조작: focus 검색 1개 → React 태그 조합 0개/빈 결과 안내 → 초기화 3개 복구. 대표 이미지 3개 naturalWidth>0 확인.
