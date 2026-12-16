@@ -2,6 +2,11 @@
 
 이준혁의 최신 포트폴리오에 **프로젝트 검색·기술 태그 필터·조건 초기화**를 추가하고, 데이터 검증·목록 관리·검색 상태의 책임을 객체로 분리했습니다. 객체는 테스트용 예제에 머물지 않고 실제 React 프로젝트 목록을 생성하는 데 사용됩니다.
 
+## 공개 저장소와 실행 사이트
+
+- 제출할 Public 저장소: https://github.com/junehuk/portfolio-oop-assignment
+- GitHub Pages: https://junehuk.github.io/portfolio-oop-assignment/
+
 ## 먼저 볼 자료
 
 - [설계 설명](docs/DESIGN.md): 개선 목적, 객체 간 협력, 개념 적용, 설계 선택과 한계
@@ -78,7 +83,7 @@ git push -u origin main
 3. 저장소 **Settings → Pages → Source → GitHub Actions**를 선택합니다.
 4. Actions에서 `Verify and deploy portfolio`를 실행합니다. 테스트·린트·빌드 후 Pages에 게시합니다.
 5. Actions가 보여주는 배포 URL을 열어 검색과 이미지 로딩을 확인하고 그 URL을 저장소 About에 기록합니다. 저장소 이름이 위 예시라면 주소는 `https://junehuk.github.io/portfolio-oop-assignment/`입니다.
-6. 과제에는 **새 공개 저장소 URL**을 제출합니다. 이 작업에서는 원격 저장소 생성·push·실제 Pages 배포는 수행하지 않았습니다.
+6. 과제에는 **새 공개 저장소 URL**을 제출합니다. 현재 저장소는 별도로 생성한 공개 과제 저장소이며, GitHub Actions로 테스트·빌드 후 Pages에 배포합니다.
 
 `vite.config.ts`의 상대 base와 콘텐츠의 상대 이미지 경로로 저장소 하위 경로를 지원합니다. 실제 하위 경로의 로컬 정적 서버에서도 검증했습니다.
 
